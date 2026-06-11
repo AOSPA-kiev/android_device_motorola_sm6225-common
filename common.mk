@@ -300,7 +300,8 @@ PRODUCT_COPY_FILES += \
 
 # Power
 PRODUCT_PACKAGES += \
-    android.hardware.power-service-qti
+    android.hardware.power-service.lineage-libperfmgr \
+    libqti-perfd-client
 
 # Properties
 PRODUCT_VENDOR_PROPERTY_BLACKLIST := \
@@ -325,6 +326,8 @@ PRODUCT_SOONG_NAMESPACES += \
     hardware/motorola \
     hardware/google/interfaces \
     hardware/google/pixel \
+	hardware/lineage/interfaces/power-libperfmgr \
+    hardware/qcom-caf/common/libqti-perfd-client \
 	vendor/qcom/opensource/usb/etc
 
 # Telephony
